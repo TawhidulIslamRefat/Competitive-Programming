@@ -16,7 +16,7 @@ int main()
 
         if (s <= k)
         {
-            cout << max(1LL, s - m % k) << '\n';
+            cout << max(0LL, s - m % k) << '\n';
         }
         else
         {
